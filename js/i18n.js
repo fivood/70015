@@ -903,9 +903,11 @@
       'ins_h1': 'Browser Extension',
       'ins_lede': 'The whole toolbox, plus screenshots and color picking that work on any page.',
       'ins_download': 'Download for Chrome / Edge',
+
+      'ins_firefox': 'Get it for Firefox',
       'ins_meta_zip': 'ZIP archive',
       'ins_meta_local': 'nothing is uploaded',
-      'ins_unsupported': 'This download is for Chrome 102+ and Edge 102+. Firefox needs a signed build, which is not published yet.',
+      'ins_unsupported': 'The download is for Chrome 102+ and Edge 102+ and is installed by hand. On Firefox 140+, install it from Firefox Add-ons instead: it updates itself.',
       'ins_why': 'Free and open source. No account, no telemetry, no network requests.',
 
       'ins_steps_title': 'Install in 4 steps',
@@ -1987,9 +1989,11 @@
       "ins_h1": "浏览器插件",
       "ins_lede": "整套工具箱，加上适用于任何网页的截图和取色。",
       "ins_download": "下载 Chrome / Edge 版",
+
+      'ins_firefox': 'Firefox 版（附加组件商店）',
       "ins_meta_zip": "ZIP 压缩包",
       "ins_meta_local": "不上传任何文件",
-      "ins_unsupported": "此下载适用于 Chrome 102+ 与 Edge 102+。Firefox 需要已签名的版本，目前尚未发布。",
+      "ins_unsupported": "下载包适用于 Chrome 102+ 与 Edge 102+，需要手动安装。Firefox 140 及以上请从 Firefox 附加组件商店安装，会自动更新。",
       "ins_why": "免费且开源。无需账号，无埋点，无网络请求。",
       "ins_steps_title": "四步安装",
       "ins_s1_t": "下载压缩包",

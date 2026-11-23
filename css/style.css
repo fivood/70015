@@ -1451,6 +1451,7 @@ body {
 
 /* Install / extension download page */
 .ins-download { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-sm); }
+.ins-download__btns { display: flex; flex-wrap: wrap; gap: var(--space-sm); }
 .ins-download__btn { gap: 10px; padding: 14px 22px; font-size: 15px; text-decoration: none; }
 .ins-download__icon { display: inline-flex; width: 18px; height: 18px; }
 .ins-download__icon svg { width: 100%; height: 100%; }
