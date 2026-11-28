@@ -1,6 +1,6 @@
 {
   "ext_name": {"message":"70015 图片工具箱"},
-  "ext_desc": {"message":"整页与选区截图、网页取色，外加 14 个本地图片工具。全部在本地处理，不上传。"},
+  "ext_desc": {"message":"整页与选区截图、网页取色，外加 15 个本地图片工具。全部在本地处理，不上传。"},
   "cmd_visible": {"message":"截取可见区域"},
   "cmd_full": {"message":"截取整个页面"},
   "cmd_selection": {"message":"截取选定区域"},

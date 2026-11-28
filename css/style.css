@@ -1602,6 +1602,39 @@ body {
   font-size: 12px;
 }
 
+/* Line Art */
+.la-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+/* Black lines need light paper in both themes; the light checker still shows transparency. */
+.la-preview {
+  position: relative;
+  overflow: hidden;
+  background: repeating-conic-gradient(#e6e6e6 0% 25%, #ffffff 0% 50%) 50% / 16px 16px;
+}
+
+/* Use the height that is free below the header instead of the shared 50vh cap. */
+.la-preview canvas {
+  max-height: max(300px, calc(100vh - 260px));
+}
+
+.la-preview.is-erasing canvas {
+  cursor: none;
+  touch-action: none;
+}
+
+.la-ring {
+  position: absolute;
+  border: 1px solid #e11d48;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #fff;
+  pointer-events: none;
+}
+
 /* Working state: a page adds body.is-working once it holds an image. The title shrinks to
    one line and the upload box to a thin "drop or click to replace" strip, so the work area
    starts near the top of the screen. Pages stay usable without it. */

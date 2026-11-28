@@ -1,6 +1,6 @@
 {
   "ext_name": {"message":"70015 Image Tools"},
-  "ext_desc": {"message":"Full-page and selection screenshots, color picking from any page, and 14 local image tools. Nothing is uploaded."},
+  "ext_desc": {"message":"Full-page and selection screenshots, color picking from any page, and 15 local image tools. Nothing is uploaded."},
   "cmd_visible": {"message":"Capture visible area"},
   "cmd_full": {"message":"Capture entire page"},
   "cmd_selection": {"message":"Capture selection"},

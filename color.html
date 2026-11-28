@@ -145,9 +145,6 @@
             </div>
           </div>
         </section>
-        </div>
-        </div>
-
         <section class="panel card">
           <div class="settings__group">
             <div class="color-head">
@@ -165,9 +162,13 @@
             <div class="harmonies" id="harmonies"></div>
           </div>
         </section>
+        </div>
+        </div>
       </div>
 
       <div id="tabPalette" role="tabpanel" hidden>
+        <div class="workbench">
+        <div class="workbench__side">
         <section class="panel card">
           <div class="upload" id="dropZone">
             <input type="file" id="fileInput" class="upload__input" accept="image/*" multiple aria-label="Choose images or folder" data-i18n-aria-label="choose_images_folder">
@@ -211,8 +212,11 @@
             <button class="btn btn--primary" id="exportBtn" type="button" data-i18n="pal_export">Export JSON</button>
           </div>
         </section>
-
+        </div>
+        <div class="workbench__main">
         <section class="palette-grid" id="paletteGrid" aria-live="polite"></section>
+        </div>
+        </div>
       </div>
     </main>
 
